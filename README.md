@@ -1,4 +1,4 @@
- Number Guessing Game & Word Counter
+## Number Guessing Game & Word Counter
 
 A beginner-friendly Python terminal project with two features:
 
