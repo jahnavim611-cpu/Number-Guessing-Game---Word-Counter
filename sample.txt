@@ -1,0 +1,4 @@
+Python is a popular programming language.
+Python is used for automation, data analysis, and web development.
+Learning Python takes practice. Practice helps you become confident.
+This sample file is used by the word counter project.
